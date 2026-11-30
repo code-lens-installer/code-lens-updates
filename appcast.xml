@@ -1,6 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
+    <item>
+      <title>Code Lens 1.4.1</title>
+      <pubDate>Mon, 30 Nov 2026 05:44:13 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <enclosure url="https://github.com/code-lens-installer/code-lens-updates/releases/download/Mac-v1.4.1/Code-Lens-macOS-1.4.1.zip" sparkle:edSignature="YePYn0bHJdt/7kimy/j1sZJ3RQon+yCiPOB5b/t5gGIatq60YtBcI6+F6Qj3lhshUBCUfyZwOzmkHDEoGMwZBA==" length="19852696" type="application/octet-stream" />
+    </item>
     <title>Code Lens updates</title>
   </channel>
 </rss>
